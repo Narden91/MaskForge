@@ -1,0 +1,15 @@
+[package]
+name = "maskforge"
+version = "0.1.0"
+edition = "2021"
+description = "Native Windows drag-and-drop AutoCAD DXF to binary BMP UV exposure mask converter"
+
+[[bin]]
+name = "maskforge"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

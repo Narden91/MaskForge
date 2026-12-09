@@ -1,0 +1,43 @@
+# Experimental CAD inputs and generated exposure masks
+data/
+output/
+*.dxf
+*.DXF
+*.dwg
+*.DWG
+*.bmp
+*.BMP
+
+# Rust build artifacts and compiled Windows binaries (distributed via GitHub Releases)
+rust_gui/target/
+target/
+**/*.rs.bk
+*.exe
+*.pdb
+
+# Python virtual environments, caches, and packaging artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.coverage
+htmlcov/
+
+# OS, editor, and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
